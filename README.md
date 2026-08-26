@@ -1,16 +1,27 @@
-# studdyappv2
+# AstraPlans
 
-A new Flutter project.
+A Flutter productivity and study app built around planning, reminders, and AI-assisted workflows.
 
-## Getting Started
+The project uses Supabase for backend services, Riverpod for state management, and Gemini for selected AI features. It also includes notification support and a multi-platform Flutter codebase.
 
-This project is a starting point for a Flutter application.
+## Stack
 
-A few resources to get you started if this is your first Flutter project:
+- Flutter / Dart
+- Riverpod
+- Supabase
+- Gemini API
+- OneSignal
+- GoRouter
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Project status
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Active personal project.
+
+## Development
+
+```bash
+flutter pub get
+flutter run
+```
+
+Environment-specific credentials should be kept outside the repository and loaded through local environment configuration.
